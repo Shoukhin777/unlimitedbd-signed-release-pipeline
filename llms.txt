@@ -1,0 +1,18 @@
+# UnlimitedBD Signed Release Pipeline
+
+> Create a canonical release artifact manifest and produce or verify detached Ed25519 signatures via explicitly selected trusted OpenSSL and key files.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Artifact manifest or operator-selected artifact directory and trusted signing/verification key, signature path and OpenSSL executable.
+
+Outputs: Canonical signed payload, artifact digest verification and detached signature result.
+
+Limits: No automatic key generation or publication. Only local signing and verification with operator-supplied keys; key trust distribution is external. Requires OpenSSL 3 with Ed25519. Signature creation refuses existing destination. No production CI or key access in tests.
